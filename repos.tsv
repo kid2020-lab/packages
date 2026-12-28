@@ -1,0 +1,21 @@
+repo	app	version	platform	chunks	head	local_dir
+claude-desktop-windows	Claude Desktop	20.3155.1	windows	109	fbd5d2984c09c5017f86bce3036aa8baee9677d6	split/claude-desktop-windows
+claude-desktop-linux	Claude Desktop	20.3155.1	linux	93	c8c8d72e92d68d9f501c7506b532959cb79882b7	split/claude-desktop-linux
+grok-build-windows	Grok Build	3.36.4	windows	8	28ac28aeccda8f9fc926c306a3c38bce8f9d4f6c	split/grok-build-windows
+grok-build-linux	Grok Build	3.36.4	linux	9	2067a83aafcef1408912c197ab8e37794435a8ee	split/grok-build-linux
+opencode-desktop-windows	OpenCode Desktop	2.6.7	windows	7	96a85d9f217375d69091a5f554a1eba08624ff2e	split/opencode-desktop-windows
+opencode-desktop-linux	OpenCode Desktop	2.6.7	linux	7	8266d50e62dac74d56f36b9d7dbaad2bc16efaa9	split/opencode-desktop-linux
+alma-desktop-windows	Alma	0.4.3159	windows	9	ec13211f84927204c45bb9272c7d34e30d5a1f77	split/alma-desktop-windows
+alma-desktop-linux	Alma	0.4.3159	linux	13	9961d57424330165b6ba6e57ae8087598f9cf5ff	split/alma-desktop-linux
+magpie-desktop-windows	Magpie	0.1.7906	windows	6	d1709fa6c7961f51a7ef8283020910d67f8b3024	split/magpie-desktop-windows
+magpie-desktop-linux	Magpie	0.1.7906	linux	6	2a26fec44c90152b8748ddb2b71c93313462ef9b	split/magpie-desktop-linux
+zcode-desktop-windows	ZCode	4.2.1	windows	10	f39a8d85a810690220fe861f978981b691d87f16	split/zcode-desktop-windows
+zcode-desktop-linux	ZCode	4.2.1	linux	9	f92b5ee7282aa7460499c31205022993dfa9689b	split/zcode-desktop-linux
+kimicode-desktop-windows	Kimi Code Desktop	1.8.1	windows	7	c90d7481111e7b35dfb8bdb84c7dad84f97bc7d5	split/kimicode-desktop-windows
+kimicode-desktop-linux	Kimi Code Desktop	1.8.1	linux	5	5e21211a7252f31eb70d2f96dcd944cd24dc9af7	split/kimicode-desktop-linux
+openhanako-desktop-windows	HanaAgent (openhanako)	1.6.31	windows	17	387485cdfc615ffd5293dfc9169ebe658a49530d	split/openhanako-desktop-windows
+openhanako-desktop-linux	HanaAgent (openhanako)	1.6.31	linux	15	0dab995223ee51a0f3da93d3842aab3a988e1d5f	split/openhanako-desktop-linux
+codex-desktop-windows	ChatGPT desktop (Codex)	26.1218.6710.0	windows	36	937658cd71c5c56560fa19c898d1e504b6609183	split/codex-desktop-windows
+codex-desktop-linux	ChatGPT desktop (Codex)	26.1218.51550	linux	23	a327e37e2c95d3512a6939c9e80959019a08bc47	split/codex-desktop-linux
+minimax-code-windows	MiniMax Code	3.1.30	windows	14	40cd5e4bec322efa875617496c70b21c42fdccdb	split/minimax-code-windows
+minimax-code-linux	MiniMax Code (community repack)	3.1.30	linux	14	564368b2212a9e94e5690443fd6d5b733128a3fe	split/minimax-code-linux
